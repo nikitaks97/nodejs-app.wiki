@@ -26,7 +26,11 @@ docker tag and push the image to dockerhub
 
 docker run container
 
+![image](https://github.com/user-attachments/assets/9259ff61-22ed-44ea-b14b-7435ed6b0a9b)
 
+Access the application from host machine
+
+![image](https://github.com/user-attachments/assets/e3cbceec-7bd3-4231-9d5b-b39e3fc8d953)
 
 
 
