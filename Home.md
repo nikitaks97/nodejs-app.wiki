@@ -16,3 +16,9 @@ docker build image
 
 ![image](https://github.com/user-attachments/assets/837e8408-0996-4210-924c-44b793e3cad3)
 
+
+docker tag and push the image to dockerhub
+
+![image](https://github.com/user-attachments/assets/46f6488c-741f-4db5-b3d2-047cefa05c9e)
+
+
