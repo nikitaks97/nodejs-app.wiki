@@ -11,3 +11,8 @@ npm test
 npm start ( locally run the application)
 
 ![image](https://github.com/user-attachments/assets/7c68f72b-33f0-453d-9c3a-84e350f9f5b9)
+
+docker build image
+
+![image](https://github.com/user-attachments/assets/837e8408-0996-4210-924c-44b793e3cad3)
+
