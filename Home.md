@@ -22,3 +22,9 @@ docker tag and push the image to dockerhub
 ![image](https://github.com/user-attachments/assets/46f6488c-741f-4db5-b3d2-047cefa05c9e)
 
 
+docker run container
+
+
+
+
+
